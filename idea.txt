@@ -1,0 +1,9 @@
+// POST:LOGIN
+// POST: reimbursements
+// GET: reimbursementsbyStatus Own reimb
+// patch: reimbursements  update own untill none have marked as approved or rejected
+    // we have to login with the user whos is set as approver and the update the status.
+// GET: reimbursementsbyStatus all those which have to be reviewed by me made by others
+//Delete: reimbursent only if not fully approved
+
+
