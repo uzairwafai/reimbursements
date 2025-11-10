@@ -26,6 +26,10 @@ const patch = (id, payload) => {
     return Reimbursement.findByIdAndUpdate(id, updateReq);
   };
 
+  const resubmit = (id,payload)=>{
+    return Reimbursement.findByIdAndUpdate(id, payload)
+  }
+
 module.exports = {
-    add,display,getByReimbIds,patch
+    add,display,getByReimbIds,patch,resubmit
 };

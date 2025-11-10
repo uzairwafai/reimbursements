@@ -11,10 +11,11 @@ const structure = new mongoose.Schema({
   },
   status: {
     type: String,
-    enum: ["pending", "rejected", "approved"],
+    enum: ["pending", "rejected", "approved","sent back"],
     required: true,
     default: "pending",
   },
+  
 });
 
 module.exports = mongoose.model("Approver", structure);

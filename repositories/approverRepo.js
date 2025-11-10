@@ -35,7 +35,7 @@ const patch = (id, payload) => {
       updateReq.$set[key] = payload[key];
   }
 
-  return Approver.findByIdAndUpdate(id, updateReq);
+  return Approver.updateMany( {approver : {$in:id}}, updateReq);
 };
 
 const getByPendingReimbId = (reimbId) =>{

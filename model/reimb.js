@@ -13,7 +13,7 @@ const structure = new mongoose.Schema({
   },
   status: {
     type: String,
-    enum: ["pending", "rejected", "approved"],
+    enum: ["pending", "rejected", "approved","sent back"],
     required: true,
     default: "pending"
   },
@@ -21,6 +21,9 @@ const structure = new mongoose.Schema({
     type: mongoose.Schema.Types.ObjectId,
     ref: "User",
   },
+  notes : {
+    type: String
+  }
 });
 
 module.exports = mongoose.model("Reimbursement", structure);
